@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Promise API (Level III)</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Лабораторна робота: Promise API</h1>
+        
+        <div id="loader" class="loader hidden">
+            <div class="spinner"></div>
+            <span>Завантаження...</span>
+        </div>
+        
+        <div id="result" class="result-box">Тут буде результат...</div>
+
+        <hr>
+
+        <section class="task-card">
+            <h2>Завдання 4: Порівняння чисел (1 сек)</h2>
+            <div class="input-group">
+                <input type="number" id="num1" placeholder="Число 1">
+                <input type="number" id="num2" placeholder="Число 2">
+            </div>
+            <button id="btn-compare">Порівняти числа</button>
+        </section>
+
+        <section class="task-card">
+            <h2>Завдання 5: Promise.all (Сума 3-х чисел)</h2>
+            <p>Запускає 3 паралельні проміси (1с, 2с, 3с) з випадковими числами.</p>
+            <button id="btn-all">Запустити Promise.all</button>
+        </section>
+    </div>
+</body>
+</html>
